@@ -9,7 +9,8 @@ cur = conn.cursor()
 # 3. SQL insert query (id is omitted on purpose)
 insert_query = """
 INSERT INTO points (x, y)
-VALUES (8, 9);
+VALUES
+(2,5)
 """
 
 # 5. Execute inserts
